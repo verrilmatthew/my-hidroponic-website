@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel Hidroponik - PT Hidroponik Sejahtera</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+    
+    <!-- Marked.js untuk render Markdown -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    
+    <!-- Highlight.js untuk syntax highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/github.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+</head>
+<body class="bg-gray-50">
+    <div class="min-h-screen">
+        <!-- Header -->
+        <header class="bg-white shadow">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+                <div class="flex items-center justify-between">
+                    <a href="/" class="flex items-center">
+                        <img src="logo.png" alt="Logo" class="h-8 w-auto">
+                        <span class="ml-2 text-xl font-bold text-gray-900">Hidroponik Sejahtera</span>
+                    </a>
+                    <nav class="hidden md:flex space-x-8">
+                        <a href="/" class="text-gray-500 hover:text-gray-900">Beranda</a>
+                        <a href="/blog.html" class="text-green-600 font-semibold">Blog</a>
+                        <a href="/produk.html" class="text-gray-500 hover:text-gray-900">Produk</a>
+                        <a href="/tentang.html" class="text-gray-500 hover:text-gray-900">Tentang Kami</a>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Article Content -->
+                <article class="md:col-span-3 bg-white rounded-lg shadow overflow-hidden">
+                    <!-- Article Header -->
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <span id="article-date"></span>
+                            <span class="mx-2">•</span>
+                            <span id="article-author"></span>
+                        </div>
+                        <h1 class="text-3xl font-bold mb-4" id="article-title"></h1>
+                        <div class="flex items-center space-x-4 text-gray-500 mb-6">
+                            <span class="flex items-center">
+                                <i class="far fa-eye mr-1"></i>
+                                <span id="article-views">0</span> views
+                            </span>
+                            <span class="flex items-center">
+                                <i class="far fa-heart mr-1"></i>
+                                <span id="article-likes">0</span> likes
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Article Image -->
+                    <img id="article-image" class="w-full h-96 object-cover" alt="">
+
+                    <!-- Article Content -->
+                    <div class="p-6 prose max-w-none" id="article-content">
+                        <!-- Konten akan dimuat secara dinamis -->
+                    </div>
+
+                    <!-- Article Footer -->
+                    <div class="p-6 border-t">
+                        <div class="flex flex-wrap gap-2 mb-6" id="article-tags">
+                            <!-- Tag akan dimuat secara dinamis -->
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <button id="like-button" class="flex items-center text-gray-500 hover:text-red-500">
+                                <i class="far fa-heart mr-2"></i>
+                                <span>Suka</span>
+                            </button>
+                            <div class="flex space-x-4">
+                                <button class="text-gray-500 hover:text-gray-700" 
+                                        title="Bagikan ke Facebook"
+                                        aria-label="Bagikan ke Facebook">
+                                    <i class="fab fa-facebook"></i>
+                                </button>
+                                <button class="text-gray-500 hover:text-gray-700"
+                                        title="Bagikan ke Twitter"
+                                        aria-label="Bagikan ke Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </button>
+                                <button class="text-gray-500 hover:text-gray-700"
+                                        title="Bagikan ke WhatsApp"
+                                        aria-label="Bagikan ke WhatsApp">
+                                    <i class="fab fa-whatsapp"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sidebar -->
+                <div class="md:col-span-1">
+                    <!-- Author Info -->
+                    <div class="bg-white rounded-lg shadow p-6 mb-6">
+                        <h3 class="text-lg font-semibold mb-4">Tentang Penulis</h3>
+                        <div class="flex items-center mb-4">
+                            <img id="author-avatar" class="w-12 h-12 rounded-full mr-4" alt="Author Avatar">
+                            <div>
+                                <h4 id="author-name" class="font-semibold"></h4>
+                                <p id="author-bio" class="text-sm text-gray-500"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Related Articles -->
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <h3 class="text-lg font-semibold mb-4">Artikel Terkait</h3>
+                        <div class="space-y-4" id="related-articles">
+                            <!-- Artikel terkait akan dimuat secara dinamis -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-gray-300 mt-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-white font-bold text-lg mb-4">Tentang Kami</h3>
+                        <p class="text-sm">
+                            PT Hidroponik Sejahtera adalah perusahaan yang berfokus pada pengembangan sistem pertanian modern dengan teknologi hidroponik.
+                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold text-lg mb-4">Kontak</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li><i class="fas fa-phone mr-2"></i> (021) 123-4567</li>
+                            <li><i class="fas fa-envelope mr-2"></i> info@hidroponiksejahtera.com</li>
+                            <li><i class="fas fa-map-marker-alt mr-2"></i> Jakarta, Indonesia</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold text-lg mb-4">Sosial Media</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-2xl hover:text-white"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="text-2xl hover:text-white"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="text-2xl hover:text-white"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-2xl hover:text-white"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="articles.js"></script>
+    <script>
+        // Fungsi untuk memformat tanggal
+        function formatDate(date) {
+            return new Date(date).toLocaleDateString('id-ID', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+        }
+
+        // Fungsi untuk merender konten Markdown
+        function renderMarkdown(content) {
+            marked.setOptions({
+                highlight: function(code, lang) {
+                    if (lang && hljs.getLanguage(lang)) {
+                        return hljs.highlight(code, { language: lang }).value;
+                    }
+                    return code;
+                }
+            });
+            return marked(content);
+        }
+
+        // Fungsi untuk memuat artikel
+        async function loadArticle() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const articleId = parseInt(urlParams.get('id'));
+            
+            if (!articleId) {
+                window.location.href = '/blog.html';
+                return;
+            }
+
+            const article = getArticleById(articleId);
+            
+            if (!article) {
+                window.location.href = '/blog.html';
+                return;
+            }
+
+            // Update view count
+            incrementArticleViews(articleId);
+
+            // Set konten artikel
+            document.getElementById('article-title').textContent = article.title;
+            document.getElementById('article-date').textContent = formatDate(article.date);
+            document.getElementById('article-author').textContent = article.author;
+            document.getElementById('article-views').textContent = article.views;
+            document.getElementById('article-likes').textContent = article.likes;
+            document.getElementById('article-image').src = article.image;
+            document.getElementById('article-content').innerHTML = renderMarkdown(article.content);
+
+            // Set tag
+            const tagsContainer = document.getElementById('article-tags');
+            tagsContainer.innerHTML = article.tags.map(tag => `
+                <span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-sm">
+                    ${tag}
+                </span>
+            `).join('');
+
+            // Set author info
+            document.getElementById('author-name').textContent = article.author;
+            document.getElementById('author-bio').textContent = 'Penulis artikel hidroponik dengan pengalaman lebih dari 5 tahun.';
+            document.getElementById('author-avatar').src = 'https://ui-avatars.com/api/?name=' + encodeURIComponent(article.author);
+
+            // Load related articles
+            const relatedArticles = getArticlesByCategory(article.category)
+                .filter(a => a.id !== article.id)
+                .slice(0, 3);
+
+            const relatedContainer = document.getElementById('related-articles');
+            relatedContainer.innerHTML = relatedArticles.map(related => `
+                <a href="/article.html?id=${related.id}" class="block hover:bg-gray-50 p-2 rounded">
+                    <h4 class="font-semibold text-gray-900">${related.title}</h4>
+                    <p class="text-sm text-gray-500">${formatDate(related.date)}</p>
+                </a>
+            `).join('');
+        }
+
+        // Event listener untuk tombol like
+        document.getElementById('like-button').addEventListener('click', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const articleId = parseInt(urlParams.get('id'));
+            
+            if (articleId) {
+                incrementArticleLikes(articleId);
+                const likesElement = document.getElementById('article-likes');
+                likesElement.textContent = parseInt(likesElement.textContent) + 1;
+                
+                this.classList.add('text-red-500');
+                this.disabled = true;
+            }
+        });
+
+        // Load artikel saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', loadArticle);
+    </script>
+</body>
+</html> 

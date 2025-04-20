@@ -1,0 +1,149 @@
+type Product {
+  id: ID!
+  name: String!
+  description: String!
+  price: Float!
+  category: String!
+  image: String!
+  stock: Int!
+  discount: Float
+  createdAt: String!
+  updatedAt: String!
+}
+
+type Customer {
+  id: ID!
+  name: String!
+  email: String!
+  phone: String
+  address: String
+  createdAt: String!
+  updatedAt: String!
+}
+
+type Review {
+  id: ID!
+  productId: ID!
+  customerId: ID!
+  rating: Int!
+  comment: String!
+  createdAt: String!
+  customer: Customer!
+}
+
+type Order {
+  id: ID!
+  customerId: ID!
+  items: [OrderItem!]!
+  total: Float!
+  status: String!
+  createdAt: String!
+  updatedAt: String!
+  customer: Customer!
+}
+
+type OrderItem {
+  productId: ID!
+  quantity: Int!
+  price: Float!
+  product: Product!
+}
+
+type AuthPayload {
+  token: String!
+  customer: Customer!
+}
+
+type Query {
+  # Query Produk
+  products(
+    category: String
+    search: String
+    sortBy: String
+    limit: Int
+    offset: Int
+  ): [Product!]!
+  product(id: ID!): Product
+  
+  # Query Pelanggan
+  customers: [Customer!]!
+  customer(id: ID!): Customer
+  
+  # Query Review
+  reviews(productId: ID!): [Review!]!
+  
+  # Query Pesanan
+  orders(customerId: ID): [Order!]!
+  order(id: ID!): Order
+
+  # Query Autentikasi
+  me: Customer
+}
+
+type Mutation {
+  # Mutasi Produk
+  createProduct(input: ProductInput!): Product!
+  updateProduct(id: ID!, input: ProductInput!): Product!
+  deleteProduct(id: ID!): Boolean!
+  
+  # Mutasi Pelanggan
+  createCustomer(input: CustomerInput!): Customer!
+  updateCustomer(id: ID!, input: CustomerInput!): Customer!
+  deleteCustomer(id: ID!): Boolean!
+  
+  # Mutasi Review
+  createReview(input: ReviewInput!): Review!
+  updateReview(id: ID!, input: ReviewInput!): Review!
+  deleteReview(id: ID!): Boolean!
+  
+  # Mutasi Pesanan
+  createOrder(input: OrderInput!): Order!
+  updateOrderStatus(id: ID!, status: String!): Order!
+  deleteOrder(id: ID!): Boolean!
+
+  # Mutasi Autentikasi
+  login(email: String!, password: String!): AuthPayload!
+  register(input: CustomerInput!): AuthPayload!
+}
+
+type Subscription {
+  # Subscription untuk update real-time
+  orderStatusChanged: Order!
+  newReviewAdded(productId: ID!): Review!
+  productStockUpdated: Product!
+}
+
+input ProductInput {
+  name: String!
+  description: String!
+  price: Float!
+  category: String!
+  image: String!
+  stock: Int!
+  discount: Float
+}
+
+input CustomerInput {
+  name: String!
+  email: String!
+  password: String!
+  phone: String
+  address: String
+}
+
+input ReviewInput {
+  productId: ID!
+  customerId: ID!
+  rating: Int!
+  comment: String!
+}
+
+input OrderInput {
+  customerId: ID!
+  items: [OrderItemInput!]!
+}
+
+input OrderItemInput {
+  productId: ID!
+  quantity: Int!
+} 

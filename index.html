@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta Tags untuk SEO -->
+    <title>PT Hidroponik Sejahtera - Solusi Pertanian Modern dengan Sistem Hidroponik</title>
+    <meta name="description" content="PT Hidroponik Sejahtera menyediakan sistem hidroponik modern, nutrisi tanaman, dan perlengkapan hidroponik berkualitas. Temukan solusi pertanian masa depan di sini.">
+    <meta name="keywords" content="hidroponik, pertanian modern, sistem hidroponik, nutrisi tanaman, urban farming, hidroponik jakarta, pertanian berkelanjutan">
+    <meta name="author" content="PT Hidroponik Sejahtera">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Google Site Verification -->
+    <meta name="google-site-verification" content="CfAIT-v0Nguv8ceUfSmKq-OvEhNqZwL4UkEsb1CDaZo" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hidroponiksejahtera.com/">
+    <meta property="og:title" content="PT Hidroponik Sejahtera - Solusi Pertanian Modern">
+    <meta property="og:description" content="Temukan sistem hidroponik modern dan perlengkapan berkualitas untuk pertanian masa depan.">
+    <meta property="og:image" content="https://hidroponiksejahtera.com/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://hidroponiksejahtera.com/">
+    <meta property="twitter:title" content="PT Hidroponik Sejahtera - Solusi Pertanian Modern">
+    <meta property="twitter:description" content="Temukan sistem hidroponik modern dan perlengkapan berkualitas untuk pertanian masa depan.">
+    <meta property="twitter:image" content="https://hidroponiksejahtera.com/images/og-image.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://hidroponiksejahtera.com/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "PT Hidroponik Sejahtera",
+        "url": "https://hidroponiksejahtera.com",
+        "logo": "https://hidroponiksejahtera.com/images/logo.png",
+        "description": "Penyedia solusi pertanian modern dengan sistem hidroponik",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Jl. Hidroponik No. 123",
+            "addressLocality": "Jakarta Selatan",
+            "postalCode": "12345",
+            "addressCountry": "ID"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+62-21-123-4567",
+            "contactType": "customer service",
+            "email": "info@hidroponiksejahtera.com",
+            "areaServed": "ID",
+            "availableLanguage": ["Indonesian", "English"]
+        },
+        "sameAs": [
+            "https://facebook.com/hidroponiksejahtera",
+            "https://twitter.com/hidroponiksejahtera",
+            "https://instagram.com/hidroponiksejahtera"
+        ]
+    }
+    </script>
+    
+    <!-- Sitemap -->
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        
+        // Konfigurasi dasar
+        gtag('config', 'G-XXXXXXXXXX', {
+            'anonymize_ip': true,
+            'cookie_domain': 'hidroponiksejahtera.com',
+            'cookie_flags': 'SameSite=None;Secure',
+            'send_page_view': true
+        });
+        
+        // Event tracking untuk interaksi penting
+        document.addEventListener('DOMContentLoaded', function() {
+            // Tracking untuk klik produk
+            document.querySelectorAll('.produk-list a').forEach(link => {
+                link.addEventListener('click', function() {
+                    gtag('event', 'product_click', {
+                        'event_category': 'engagement',
+                        'event_label': this.href
+                    });
+                });
+            });
+            
+            // Tracking untuk form submission
+            document.querySelectorAll('form').forEach(form => {
+                form.addEventListener('submit', function() {
+                    gtag('event', 'form_submit', {
+                        'event_category': 'conversion',
+                        'event_label': this.id || 'form'
+                    });
+                });
+            });
+            
+            // Tracking untuk scroll depth
+            let scrollDepth = 0;
+            window.addEventListener('scroll', function() {
+                const newScrollDepth = Math.round((window.scrollY + window.innerHeight) / document.documentElement.scrollHeight * 100);
+                if (newScrollDepth > scrollDepth) {
+                    scrollDepth = newScrollDepth;
+                    gtag('event', 'scroll_depth', {
+                        'event_category': 'engagement',
+                        'event_label': scrollDepth + '%'
+                    });
+                }
+            });
+        });
+    </script>
+
+    <!-- Hotjar -->
+    <script>
+        (function(h,o,t,j,a,r){
+            h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+            h._hjSettings={hjid:'0',hjsv:6};
+            a=o.getElementsByTagName('head')[0];
+            r=o.createElement('script');r.async=1;
+            r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    </script>
+
+    <!-- Facebook Pixel -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', 'XXXXXXXXXXXXXXX');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=XXXXXXXXXXXXXXX&ev=PageView&noscript=1"/>
+    </noscript>
+
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Top Bar -->
+    <div class="bg-gray-900 text-white text-sm py-1 px-4 flex justify-between items-center">
+        <div class="hidden sm:flex space-x-6">
+            <a class="hover:underline" href="#">Jual di Hidroponik</a>
+            <a class="hover:underline" href="#">Layanan Pelanggan</a>
+            <a class="hover:underline" href="#">Voucher</a>
+            <a class="hover:underline" href="register.html">Daftar</a>
+        </div>
+        <div class="flex space-x-4 items-center">
+            <a class="hover:underline" href="login.html" id="login-btn">Masuk</a>
+            <a class="hover:underline" href="#" id="logout-btn" style="display: none;">Keluar</a>
+            <a class="hover:underline" href="#">Keranjang (0)</a>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="bg-white shadow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <!-- Logo -->
+                <a class="flex items-center space-x-2" href="#">
+                    <img alt="PT Hidroponik Sejahtera logo" class="h-12 w-12 object-contain" src="https://storage.googleapis.com/a1aa/image/397fef4b-115b-4582-c222-3fe9722c6046.jpg"/>
+                    <span class="text-2xl font-extrabold text-green-700 select-none">Hidroponik Sejahtera</span>
+                </a>
+
+                <!-- Search Bar -->
+                <form class="hidden sm:flex flex-grow max-w-2xl mx-6">
+                    <label class="sr-only" for="search">Cari produk</label>
+                    <input class="w-full border border-gray-300 rounded-l-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-600 focus:border-green-600" 
+                           id="search" 
+                           placeholder="Cari sistem hidroponik, nutrisi, lampu tumbuh..." 
+                           type="text"/>
+                    <button aria-label="Cari" class="bg-green-600 hover:bg-green-700 text-white px-4 rounded-r-md" type="submit">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+
+                <!-- User Menu -->
+                <div class="hidden sm:flex items-center space-x-4" id="user-menu" style="display: none;">
+                    <div class="relative">
+                        <button class="flex items-center space-x-2 text-gray-700 hover:text-green-700 focus:outline-none" id="user-menu-button">
+                            <i class="fas fa-user-circle text-2xl"></i>
+                            <span id="user-name">Nama Pengguna</span>
+                        </button>
+                        <div class="hidden absolute right-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5" id="user-dropdown">
+                            <div class="py-1" role="menu" aria-orientation="vertical">
+                                <a href="profile.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Profil Saya</a>
+                                <a href="orders.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Pesanan Saya</a>
+                                <a href="wishlist.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem">Wishlist</a>
+                                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100" role="menuitem" id="logout-link">Keluar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="sm:hidden flex items-center">
+                    <button aria-label="Buka menu" class="text-gray-700 hover:text-green-700 focus:outline-none focus:ring-2 focus:ring-green-600" id="mobile-menu-button">
+                        <i class="fas fa-bars fa-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Search Bar -->
+        <div class="sm:hidden px-4 pb-4 hidden" id="mobile-search-container">
+            <form class="flex">
+                <input class="flex-grow border border-gray-300 rounded-l-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-green-600 focus:border-green-600" 
+                       placeholder="Cari produk hidroponik..." 
+                       type="text"/>
+                <button aria-label="Cari" class="bg-green-600 hover:bg-green-700 text-white px-4 rounded-r-md" type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav class="hidden sm:flex bg-green-700 text-white text-sm font-semibold select-none">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex space-x-6 py-2 overflow-x-auto scrollbar-hide">
+                <a class="hover:bg-green-800 px-3 py-2 rounded-md whitespace-nowrap" href="#">Sistem Hidroponik</a>
+                <a class="hover:bg-green-800 px-3 py-2 rounded-md whitespace-nowrap" href="#">Lampu Tumbuh</a>
+                <a class="hover:bg-green-800 px-3 py-2 rounded-md whitespace-nowrap" href="#">Nutrisi & Pupuk</a>
+                <a class="hover:bg-green-800 px-3 py-2 rounded-md whitespace-nowrap" href="#">Tenda Tumbuh</a>
+                <a class="hover:bg-green-800 px-3 py-2 rounded-md whitespace-nowrap" href="#">Benih & Tanaman</a>
+                <a class="hover:bg-green-800 px-3 py-2 rounded-md whitespace-nowrap" href="#">Pompa & Timer</a>
+                <a class="hover:bg-green-800 px-3 py-2 rounded-md whitespace-nowrap" href="#">Aksesoris</a>
+                <a class="hover:bg-green-800 px-3 py-2 rounded-md whitespace-nowrap" href="#">Promo</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Dropdown -->
+    <div class="sm:hidden bg-white border-b border-gray-200 hidden" id="mobile-menu-dropdown">
+        <nav class="flex flex-col space-y-1 px-4 py-3">
+            <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="#">Sistem Hidroponik</a>
+            <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="#">Lampu Tumbuh</a>
+            <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="#">Nutrisi & Pupuk</a>
+            <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="#">Tenda Tumbuh</a>
+            <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="#">Benih & Tanaman</a>
+            <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="#">Pompa & Timer</a>
+            <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="#">Aksesoris</a>
+            <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="#">Promo</a>
+            <div class="border-t border-gray-200 pt-2">
+                <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="profile.html">Profil Saya</a>
+                <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="orders.html">Pesanan Saya</a>
+                <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="wishlist.html">Wishlist</a>
+                <a class="text-gray-700 hover:bg-gray-100 rounded-md px-3 py-2 font-semibold" href="#" id="mobile-logout">Keluar</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6">
+        <!-- Hero Section -->
+        <section class="relative bg-white rounded-lg shadow-md overflow-hidden mb-10">
+            <img alt="Sistem hidroponik modern dengan tanaman hijau subur" 
+                 class="w-full h-64 sm:h-96 object-cover" 
+                 src="https://storage.googleapis.com/a1aa/image/72917c3c-a305-4d74-ad39-4e718a18198b.jpg"/>
+            <div class="absolute inset-0 bg-gradient-to-r from-green-900/80 via-green-800/60 to-transparent flex flex-col justify-center px-6 sm:px-12">
+                <h1 class="text-white text-3xl sm:text-5xl font-extrabold max-w-xl leading-tight">
+                    Tumbuh Segar, Tumbuh Cerdas dengan Hidroponik
+                </h1>
+                <p class="text-green-200 mt-4 max-w-md text-lg sm:text-xl">
+                    Temukan sistem hidroponik, nutrisi, dan lampu tumbuh terbaik untuk menanam kebun Anda sepanjang tahun.
+                </p>
+                <a class="mt-6 inline-block bg-green-600 hover:bg-green-700 text-white font-semibold px-6 py-3 rounded-md shadow-lg transition" href="#produk">
+                    Belanja Sekarang
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured Categories -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-gray-900">Belanja berdasarkan Kategori</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-6">
+                <a class="bg-white rounded-lg shadow hover:shadow-lg transition flex flex-col items-center p-4" href="#">
+                    <img alt="Sistem hidroponik modern" class="w-28 h-28 object-contain mb-3" src="https://storage.googleapis.com/a1aa/image/1282ed1d-073a-4853-e884-77f8933b4cef.jpg"/>
+                    <span class="text-gray-800 font-semibold text-center">Sistem Hidroponik</span>
+                </a>
+                <a class="bg-white rounded-lg shadow hover:shadow-lg transition flex flex-col items-center p-4" href="#">
+                    <img alt="Lampu tumbuh LED" class="w-28 h-28 object-contain mb-3" src="https://storage.googleapis.com/a1aa/image/ca33b758-4fd4-46fe-a7f9-817127bb688f.jpg"/>
+                    <span class="text-gray-800 font-semibold text-center">Lampu Tumbuh</span>
+                </a>
+                <a class="bg-white rounded-lg shadow hover:shadow-lg transition flex flex-col items-center p-4" href="#">
+                    <img alt="Nutrisi hidroponik" class="w-28 h-28 object-contain mb-3" src="https://storage.googleapis.com/a1aa/image/51f48ba8-63ef-4bd3-dcd2-0aa6cad11180.jpg"/>
+                    <span class="text-gray-800 font-semibold text-center">Nutrisi & Pupuk</span>
+                </a>
+                <a class="bg-white rounded-lg shadow hover:shadow-lg transition flex flex-col items-center p-4" href="#">
+                    <img alt="Tenda tumbuh" class="w-28 h-28 object-contain mb-3" src="https://storage.googleapis.com/a1aa/image/9866cd47-2321-4c3e-5e15-53bd7eb60232.jpg"/>
+                    <span class="text-gray-800 font-semibold text-center">Tenda Tumbuh</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <section class="mb-16" id="produk">
+            <h2 class="text-2xl font-bold mb-6 text-gray-900">Produk Terlaris</h2>
+            
+            <!-- Search and Filter Section -->
+            <div class="bg-white rounded-lg shadow-md p-4 mb-6">
+                <div class="flex flex-col md:flex-row gap-4">
+                    <!-- Search Bar -->
+                    <div class="flex-grow">
+                        <div class="relative">
+                            <input type="text" 
+                                   id="search-input"
+                                   class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-600" 
+                                   placeholder="Cari produk...">
+                            <button class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600"
+                                    aria-label="Cari produk">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Sort Dropdown -->
+                    <div class="w-full md:w-48">
+                        <select id="sort-select" 
+                                class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-600"
+                                aria-label="Urutkan produk">
+                            <option value="popularity">Terpopuler</option>
+                            <option value="price_asc">Harga Terendah</option>
+                            <option value="price_desc">Harga Tertinggi</option>
+                            <option value="rating">Rating Tertinggi</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <!-- Filter Section -->
+                <div class="mt-4 grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <!-- Category Filter -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Kategori</label>
+                        <div class="space-y-2">
+                            <label class="flex items-center">
+                                <input type="checkbox" 
+                                       class="category-filter" 
+                                       value="sistem-hidroponik"
+                                       aria-label="Sistem Hidroponik">
+                                <span class="ml-2">Sistem Hidroponik</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" class="category-filter" value="lampu-tumbuh">
+                                <span class="ml-2">Lampu Tumbuh</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" class="category-filter" value="nutrisi">
+                                <span class="ml-2">Nutrisi & Pupuk</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" class="category-filter" value="tenda">
+                                <span class="ml-2">Tenda Tumbuh</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Price Range Filter -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Rentang Harga</label>
+                        <div class="space-y-2">
+                            <label class="flex items-center">
+                                <input type="radio" 
+                                       name="price-range" 
+                                       class="price-range-filter" 
+                                       value="0-500000"
+                                       aria-label="Harga Rp 0 - 500.000">
+                                <span class="ml-2">Rp 0 - 500.000</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" 
+                                       name="price-range" 
+                                       class="price-range-filter" 
+                                       value="500000-1000000"
+                                       aria-label="Harga Rp 500.000 - 1.000.000">
+                                <span class="ml-2">Rp 500.000 - 1.000.000</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" name="price-range" class="price-range-filter" value="1000000-2000000">
+                                <span class="ml-2">Rp 1.000.000 - 2.000.000</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" name="price-range" class="price-range-filter" value="2000000-">
+                                <span class="ml-2">> Rp 2.000.000</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Rating Filter -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Rating</label>
+                        <div class="space-y-2">
+                            <div class="flex items-center" role="radiogroup" aria-labelledby="rating-label">
+                                <span id="rating-label" class="sr-only">Filter berdasarkan rating</span>
+                                <input type="radio" 
+                                       name="rating" 
+                                       class="rating-filter" 
+                                       value="4"
+                                       id="rating-4"
+                                       aria-labelledby="rating-label rating-4-label">
+                                <span id="rating-4-label" class="sr-only">Rating 4 bintang</span>
+                                <label for="rating-4" class="ml-2 flex text-yellow-400">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-o"></i>
+                                </label>
+                            </div>
+                            <label class="flex items-center">
+                                <input type="radio" 
+                                       name="rating" 
+                                       class="rating-filter" 
+                                       value="3"
+                                       aria-label="Rating 3 bintang">
+                                <span class="ml-2 flex text-yellow-400">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-o"></i>
+                                    <i class="fas fa-star-o"></i>
+                                </span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" 
+                                       name="rating" 
+                                       class="rating-filter" 
+                                       value="2"
+                                       id="rating-2"
+                                       aria-label="Rating 2 bintang">
+                                <span class="ml-2 flex text-yellow-400">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-o"></i>
+                                    <i class="fas fa-star-o"></i>
+                                    <i class="fas fa-star-o"></i>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Clear Filters -->
+                    <div class="flex items-end">
+                        <button id="clear-filters" 
+                                class="w-full bg-gray-200 text-gray-700 px-4 py-2 rounded-md hover:bg-gray-300">
+                            Hapus Filter
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Products List -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 produk-list">
+                <!-- Produk akan dimuat secara dinamis -->
+            </div>
+        </section>
+
+        <!-- Deals Section -->
+        <section class="mb-16">
+            <h2 class="text-2xl font-bold mb-6 text-gray-900">Promo Hari Ini</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow p-4 flex flex-col items-center">
+                    <img alt="Paket Starter Hidroponik" class="w-full h-40 object-contain mb-4" src="https://storage.googleapis.com/a1aa/image/76217bb3-20ac-4f82-1122-b5c682a73b3d.jpg"/>
+                    <h3 class="text-gray-900 font-semibold text-lg mb-2 text-center">Paket Starter Hidroponik</h3>
+                    <p class="text-green-700 font-bold text-xl mb-2">Rp 2.199.000</p>
+                    <p class="text-sm text-gray-600 line-through mb-4">Rp 2.999.000</p>
+                    <button class="bg-green-600 hover:bg-green-700 text-white py-2 px-6 rounded-md font-semibold transition">Tambah ke Keranjang</button>
+                </div>
+                <!-- Deal lainnya akan dimuat secara dinamis -->
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="bg-green-700 rounded-lg p-8 text-white mb-16">
+            <h2 class="text-3xl font-extrabold mb-4">Dapatkan Info & Promo Terbaru</h2>
+            <p class="mb-6 max-w-xl">
+                Berlangganan newsletter kami dan dapatkan penawaran eksklusif, tips, dan tren hidroponik terbaru langsung ke email Anda.
+            </p>
+            <form class="flex flex-col sm:flex-row max-w-xl gap-4">
+                <label class="sr-only" for="email">Alamat email</label>
+                <input class="flex-grow rounded-md px-4 py-3 text-gray-900 focus:outline-none focus:ring-2 focus:ring-green-300" 
+                       id="email" 
+                       placeholder="Masukkan alamat email Anda" 
+                       required 
+                       type="email"/>
+                <button class="bg-white text-green-700 font-bold rounded-md px-6 py-3 hover:bg-green-100 transition" type="submit">
+                    Berlangganan
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 sm:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4">Tentang Hidroponik Sejahtera</h3>
+                <p class="text-sm leading-relaxed">
+                    Hidroponik Sejahtera adalah toko satu atap untuk semua kebutuhan berkebun hidroponik Anda. Kami menyediakan produk berkualitas dan saran ahli untuk membantu Anda menanam tanaman segar dan sehat sepanjang tahun.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4">Layanan Pelanggan</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a class="hover:underline" href="#">Hubungi Kami</a></li>
+                    <li><a class="hover:underline" href="#">Pengiriman & Pengantaran</a></li>
+                    <li><a class="hover:underline" href="#">Pengembalian & Penggantian</a></li>
+                    <li><a class="hover:underline" href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold text-lg mb-4">Terhubung dengan Kami</h3>
+                <div class="flex space-x-4 mb-4">
+                    <a aria-label="Facebook" class="hover:text-white text-2xl" href="#"><i class="fab fa-facebook-square"></i></a>
+                    <a aria-label="Twitter" class="hover:text-white text-2xl" href="#"><i class="fab fa-twitter-square"></i></a>
+                    <a aria-label="Instagram" class="hover:text-white text-2xl" href="#"><i class="fab fa-instagram-square"></i></a>
+                    <a aria-label="YouTube" class="hover:text-white text-2xl" href="#"><i class="fab fa-youtube-square"></i></a>
+                </div>
+                <p class="text-sm">© 2024 PT Hidroponik Sejahtera. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Live Chat Widget -->
+    <div id="live-chat-widget" class="fixed bottom-4 right-4 z-50">
+        <button class="bg-green-600 hover:bg-green-700 text-white rounded-full p-3 shadow-lg"
+                aria-label="Buka live chat"
+                title="Chat dengan customer service">
+            <i class="fas fa-comments text-xl"></i>
+        </button>
+    </div>
+
+    <!-- Support Ticket Modal -->
+    <div id="support-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50">
+        <div class="flex items-center justify-center min-h-screen">
+            <div class="bg-white rounded-lg shadow-xl w-full max-w-md mx-4">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-lg font-semibold">Buat Tiket Dukungan</h3>
+                        <button class="text-gray-500 hover:text-gray-700"
+                                aria-label="Tutup modal"
+                                onclick="closeSupportModal()">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <form id="support-form" class="space-y-4">
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-700">Subjek</label>
+                            <input type="text" id="subject" name="subject" required
+                                   class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-green-500 focus:ring-green-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Pesan</label>
+                            <textarea id="message" name="message" rows="4" required
+                                      class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-green-500 focus:ring-green-500"></textarea>
+                        </div>
+                        <button type="submit" 
+                                class="w-full bg-green-600 text-white py-2 px-4 rounded-md hover:bg-green-700">
+                            Kirim Tiket
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Google Maps -->
+    <div class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold text-gray-900 mb-6">Lokasi Kami</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="h-96 rounded-lg overflow-hidden">
+                    <div id="map" class="w-full h-full"></div>
+                </div>
+                <div class="space-y-4">
+                    <h3 class="text-xl font-semibold">PT Hidroponik Sejahtera</h3>
+                    <p class="text-gray-600">
+                        Jl. Hidroponik No. 123<br>
+                        Jakarta Selatan, 12345<br>
+                        Indonesia
+                    </p>
+                    <div class="space-y-2">
+                        <button onclick="getDirections()" 
+                                class="bg-green-600 text-white py-2 px-4 rounded-md hover:bg-green-700">
+                            Dapatkan Petunjuk Arah
+                        </button>
+                        <p class="text-sm text-gray-500">
+                            Klik tombol di atas untuk mendapatkan petunjuk arah dari lokasi Anda saat ini.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+    <script src="auth.js"></script>
+    <!-- Tawk.to Live Chat -->
+    <script type="text/javascript">
+        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+        (function(){
+            var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+            s1.async=true;
+            s1.src='https://embed.tawk.to/YOUR_TAWKTO_ID/default';
+            s1.charset='UTF-8';
+            s1.setAttribute('crossorigin','*');
+            s0.parentNode.insertBefore(s1,s0);
+        })();
+    </script>
+    <!-- Google Maps API -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&callback=initMap" async defer></script>
+    <script>
+        // Fungsi untuk inisialisasi peta
+        function initMap() {
+            const location = { lat: -6.2088, lng: 106.8456 }; // Koordinat Jakarta
+            const map = new google.maps.Map(document.getElementById("map"), {
+                zoom: 15,
+                center: location,
+            });
+            const marker = new google.maps.Marker({
+                position: location,
+                map: map,
+                title: "PT Hidroponik Sejahtera"
+            });
+        }
+
+        // Fungsi untuk mendapatkan petunjuk arah
+        function getDirections() {
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(function(position) {
+                    const userLocation = {
+                        lat: position.coords.latitude,
+                        lng: position.coords.longitude
+                    };
+                    const destination = { lat: -6.2088, lng: 106.8456 }; // Koordinat Jakarta
+                    window.open(`https://www.google.com/maps/dir/?api=1&origin=${userLocation.lat},${userLocation.lng}&destination=${destination.lat},${destination.lng}`);
+                });
+            } else {
+                alert("Geolocation tidak didukung oleh browser Anda.");
+            }
+        }
+
+        // Fungsi untuk modal support ticket
+        function openSupportModal() {
+            document.getElementById('support-modal').classList.remove('hidden');
+        }
+
+        function closeSupportModal() {
+            document.getElementById('support-modal').classList.add('hidden');
+        }
+
+        // Event listener untuk form support ticket
+        document.getElementById('support-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Implementasi pengiriman tiket ke backend
+            alert('Tiket dukungan Anda telah terkirim. Kami akan segera menghubungi Anda.');
+            closeSupportModal();
+        });
+    </script>
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-messaging.js"></script>
+    
+    <!-- Service Worker -->
+    <script>
+        // Inisialisasi Firebase
+        const firebaseConfig = {
+            apiKey: "YOUR_API_KEY",
+            authDomain: "YOUR_AUTH_DOMAIN",
+            projectId: "YOUR_PROJECT_ID",
+            storageBucket: "YOUR_STORAGE_BUCKET",
+            messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+            appId: "YOUR_APP_ID"
+        };
+        
+        // Inisialisasi Firebase
+        firebase.initializeApp(firebaseConfig);
+        
+        // Inisialisasi Firebase Cloud Messaging
+        const messaging = firebase.messaging();
+        
+        // Request permission untuk notifications
+        function requestNotificationPermission() {
+            messaging.requestPermission()
+                .then(() => {
+                    console.log('Notification permission granted.');
+                    return messaging.getToken();
+                })
+                .then((token) => {
+                    console.log('FCM Token:', token);
+                    // Simpan token ke server untuk mengirim notifikasi
+                    saveTokenToServer(token);
+                })
+                .catch((err) => {
+                    console.log('Unable to get permission to notify.', err);
+                });
+        }
+        
+        // Handler untuk pesan yang diterima saat aplikasi di foreground
+        messaging.onMessage((payload) => {
+            console.log('Message received:', payload);
+            
+            const notificationTitle = payload.notification.title;
+            const notificationOptions = {
+                body: payload.notification.body,
+                icon: '/images/logo.png',
+                badge: '/images/badge.png',
+                data: payload.data,
+                actions: [
+                    {
+                        action: 'open',
+                        title: 'Buka'
+                    }
+                ]
+            };
+            
+            // Tampilkan notifikasi
+            new Notification(notificationTitle, notificationOptions);
+        });
+        
+        // Handler untuk klik notifikasi
+        self.addEventListener('notificationclick', (event) => {
+            event.notification.close();
+            
+            if (event.action === 'open') {
+                // Buka halaman yang sesuai berdasarkan data notifikasi
+                const url = event.notification.data.url;
+                event.waitUntil(
+                    clients.openWindow(url)
+                );
+            }
+        });
+        
+        // Service Worker untuk menangani notifikasi di background
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/firebase-messaging-sw.js')
+                .then((registration) => {
+                    messaging.useServiceWorker(registration);
+                    console.log('Service Worker registered:', registration);
+                })
+                .catch((err) => {
+                    console.log('Service Worker registration failed:', err);
+                });
+        }
+        
+        // Fungsi untuk menyimpan token ke server
+        function saveTokenToServer(token) {
+            // Implementasi pengiriman token ke server
+            fetch('/api/save-token', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ token }),
+            })
+            .then(response => response.json())
+            .then(data => console.log('Token saved:', data))
+            .catch(error => console.error('Error saving token:', error));
+        }
+        
+        // Tambahkan tombol untuk mengaktifkan notifikasi
+        document.addEventListener('DOMContentLoaded', () => {
+            const notificationButton = document.createElement('button');
+            notificationButton.className = 'fixed bottom-4 left-4 bg-green-600 hover:bg-green-700 text-white rounded-full p-3 shadow-lg';
+            notificationButton.innerHTML = '<i class="fas fa-bell"></i>';
+            notificationButton.setAttribute('aria-label', 'Aktifkan notifikasi');
+            notificationButton.setAttribute('title', 'Klik untuk menerima notifikasi');
+            notificationButton.onclick = requestNotificationPermission;
+            
+            document.body.appendChild(notificationButton);
+        });
+    </script>
+</body>
+</html> 
