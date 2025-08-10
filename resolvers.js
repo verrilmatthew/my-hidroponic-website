@@ -1,4 +1,4 @@
-const { PubSub } = require('apollo-server');
+const { PubSub, withFilter } = require('apollo-server-express');
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const pubsub = new PubSub();
@@ -224,8 +224,10 @@ const resolvers = {
       subscribe: () => pubsub.asyncIterator(['ORDER_STATUS_CHANGED'])
     },
     newReviewAdded: {
-      subscribe: (_, { productId }) => 
-        pubsub.asyncIterator(['NEW_REVIEW_ADDED'])
+      subscribe: withFilter(
+        () => pubsub.asyncIterator(['NEW_REVIEW_ADDED']),
+        (payload, variables) => payload.productId === variables.productId
+      )
     },
     productStockUpdated: {
       subscribe: () => pubsub.asyncIterator(['PRODUCT_STOCK_UPDATED'])
